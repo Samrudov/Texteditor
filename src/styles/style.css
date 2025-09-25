@@ -1,0 +1,63 @@
+/* Allgemeine Einstellungen */
+* {
+    -fx-font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    -fx-font-size: 14px;
+    -fx-base: #202428;
+}
+
+/* Toolbar */
+.tool-bar {
+    -fx-background-color: linear-gradient(to right, #202428, #202428);
+    -fx-padding: 5px;
+    -fx-spacing: 10px;
+    -fx-border-radius: 5px;
+}
+
+/* button der Toolbar */
+.tool-bar-button {
+    -fx-background-color: #202428;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 5px 10px;
+    -fx-border-radius: 5px;
+    -fx-focus-color: transparent;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+}
+
+.tool-bar-button:hover {
+    -fx-background-color: #5a9eff;
+}
+
+.tool-bar-button:pressed {
+    -fx-background-color: #3a7ef3;
+}
+
+/* Suchfeld */
+.search-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px 10px;
+    -fx-font-size: 14px;
+    -fx-focus-color: #7eb6ff;
+}
+
+/* Textfeld des Editors */
+.text-area {
+    -fx-background-color: #202428;
+    -fx-text-fill: #333333;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5px;
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 5, 0, 0, 2);
+}
+
+/* tooltip */
+.tooltip {
+    -fx-background-color: #f9f9f9;
+    -fx-text-fill: #333333;
+    -fx-padding: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #202428;
+}
